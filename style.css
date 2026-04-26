@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+}
+
+.form {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+input, textarea {
+    width: 100%;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+textarea {
+    height: 120px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #4facfe;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #007bff;
+}
+
+/* Paper Design */
+.paper {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.paper h2 {
+    text-align: center;
+}
+
+.paper .top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.paper hr {
+    margin: 10px 0;
+}
+.paper img {
+    width: 80px;
+    display: block;
+    margin: auto;
+}
+
+.paper h2, .paper h3 {
+    text-align: center;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+}

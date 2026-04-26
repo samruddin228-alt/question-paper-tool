@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Question Paper Generator</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- PDF library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.2/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📄 Question Paper Generator</h1>
+
+    <div class="form">
+        <input id="school" placeholder="School Name">
+        <input id="exam" placeholder="Exam Name">
+        <input id="subject" placeholder="Subject">
+        <input id="time" placeholder="Time">
+        <input id="marks" placeholder="Max Marks">
+
+        <input type="file" id="logo">
+
+        <textarea id="questions" placeholder="Section A Questions (1 per line)"></textarea>
+        <textarea id="questionsB" placeholder="Section B Questions (1 per line)"></textarea>
+
+        <button onclick="generate()">Generate Paper</button>
+        <button onclick="downloadPDF()">Download PDF</button>
+        <button onclick="printPaper()">Print</button>
+    </div>
+
+    <div id="output" class="paper"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
